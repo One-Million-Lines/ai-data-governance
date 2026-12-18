@@ -20,3 +20,6 @@ pnpm-debug.log*
 !.vscode/extensions.json
 
 prompt*.txt
+
+# TypeScript build cache
+*.tsbuildinfo
