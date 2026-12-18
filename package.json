@@ -1,7 +1,7 @@
 {
   "name": "ai-data-governance",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "homepage": "/demo/ai-data-governance",
   "scripts": {
